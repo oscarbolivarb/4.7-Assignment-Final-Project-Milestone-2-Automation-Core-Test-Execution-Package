@@ -28,6 +28,8 @@ Overall, this assignment showed how automated testing can improve software relia
 References	
  
 Hellmann, T. D., Sharma, A., Ferreira, J. & Maurer, F. (2012). Agile Testing: Past, Present, and Future -- Charting a Systematic Map of Testing in Agile Software Development. IEEE http://doi.org/10.1109/Agile.2012.8
+
 Baresi, L. & Pezze, M. (2006). An Introduction to Software Testing. Science Direct. https://doi.org/10.1016/j.entcs.2005.12.014
+
 Gurcan, F., Menekse Dalveren, G. G., Cagiltay, N. E., Roman, D. & Soylu, A. (2022). Evolution of Software Testing Strategies and Trends: Semantic Content Analysis of Software Research Corpus of the Last 40 Years. IEEE. http://doi.org/10.1109/ACCESS.2022.3211949
 
